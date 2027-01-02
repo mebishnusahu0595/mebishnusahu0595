@@ -33,7 +33,7 @@ I build websites, Android apps and business software in Bhilai, India. 64 projec
 
 - **[SamarthyaBot](https://github.com/mebishnusahu0595/SamarthyaBot)**: AI agent for the terminal with local memory. `npm i -g samarthya-bot`
 - **[Ember](https://github.com/mebishnusahu0595/Ember---The-ServerLess-Platform)**: serverless runtime on Firecracker microVMs, in Go
-- **[Money muling detector](https://github.com/mebishnusahu0595/rift-money-muling-detection)**: finds fraud rings in transaction graphs, in C++20. 1st place, RIFT Hackathon Bangalore
+- **[Money muling detector](https://github.com/mebishnusahu0595/rift-money-muling-detection)**: finds fraud rings in transaction graphs, in C++20. Participant, RIFT Hackathon Bangalore
 
 ---
 
